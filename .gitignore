@@ -1,0 +1,28 @@
+# Build output
+.build/
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# Xcode (generated)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Pi agent config (local only)
+.pi/
+
+# Secrets & credentials (safety net)
+*.env
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
